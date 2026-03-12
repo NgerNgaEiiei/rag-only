@@ -1,0 +1,5 @@
+openai>=1.79.0           # ใช้งาน OpenAI API เช่น Chat ,หรือ Embedding
+PyPDF2>=3.0.1            # ใช้สำหรับอ่านและแปลงเนื้อหาจากไฟล์ PDF
+langchain>=0.3.25        # Framework สำหรับสร้าง LLM application
+qdrant-client>=1.14.2    # client สำหรับเชื่อมต่อ vector database (Qdrant)
+streamlit>=1.35.0        # เอาไว้สร้าง UI ง่าย ๆ มาครอบ chatbot หรือแอปต้นแบบ
